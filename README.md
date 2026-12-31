@@ -65,10 +65,6 @@ I'm an MCA student specializing in Cybersecurity at **PES University, Bengaluru*
 
 ---
 
-## GitHub Analytics
-
----
-
 ## 📊 GitHub Analytics
 
 <p align="center">
