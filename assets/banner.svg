@@ -1,1 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071426"/>
+      <stop offset="100%" stop-color="#102f4d"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop offset="0%" stop-color="#00d4ff"/>
+      <stop offset="100%" stop-color="#477bff"/>
+    </linearGradient>
+  </defs>
 
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+
+  <g fill="none" stroke="#159acb" stroke-width="1.5" opacity=".3">
+    <path d="M750 0 L850 100 L950 0 M850 100 L950 200 L1050 100 L1150 200 L1200 150"/>
+    <path d="M750 200 L850 100 L950 200 L1050 100 L1150 200"/>
+    <path d="M950 0 L1050 100 L1150 0 M1050 100 L1150 200"/>
+    <path d="M800 300 L900 200 L1000 300 M1000 300 L1100 200 L1200 300"/>
+  </g>
+
+  <g fill="#16c7ff">
+    <circle cx="850" cy="100" r="4"/>
+    <circle cx="950" cy="200" r="4"/>
+    <circle cx="1050" cy="100" r="4"/>
+    <circle cx="1150" cy="200" r="4"/>
+  </g>
+
+  <g transform="translate(85 75)">
+    <path d="M55 0 L105 20 V65 C105 100 80 125 55 140 C30 125 5 100 5 65 V20 Z" fill="none" stroke="url(#accent)" stroke-width="5"/>
+    <path d="M30 68 L48 86 L82 48" fill="none" stroke="#00d4ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="230" y="135" fill="#ffffff" font-family="Arial,sans-serif" font-size="48" font-weight="bold" letter-spacing="3">VAIBHAV L GOWDA</text>
+
+  <text x="233" y="185" fill="#46cfff" font-family="Arial,sans-serif" font-size="20" letter-spacing="4">CYBERSECURITY • NETWORK SECURITY • SOC ANALYST</text>
+
+  <path d="M230 210 H700" stroke="#1b9ed0" stroke-width="2" opacity=".6"/>
+
+  <text x="233" y="245" fill="#a9c5df" font-family="Arial,sans-serif" font-size="15" letter-spacing="2">LEARN / BUILD / SECURE</text>
+</svg>
