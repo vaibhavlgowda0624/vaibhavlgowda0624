@@ -1,9 +1,6 @@
-<div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Vaibhav Cybersecurity Banner">
-</div>
-<div align="center">
-  <img src="assets/banner.svg" width="100%" />
-</div>
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Vaibhav Cybersecurity Banner"/>
+</p>
 
 # VAIBHAV L GOWDA
 
