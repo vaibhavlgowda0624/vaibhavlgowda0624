@@ -67,14 +67,18 @@ I'm an MCA student specializing in Cybersecurity at **PES University, Bengaluru*
 
 ## GitHub Analytics
 
-<div align="center">
+---
 
-![Stats](https://github-readme-stats.vercel.app/api?username=vaibhavgowda0624&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavgowda0624&layout=compact&theme=tokyonight&hide_border=true)
+## 📊 GitHub Analytics
 
-![Streak](https://streak-stats.demolab.com?user=vaibhavgowda0624&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=vaibhavlgowda0624&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavlgowda0624&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+</p>
 
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=vaibhavlgowda0624&theme=tokyonight&hide_border=true"/>
+</p>
 
 ---
 
